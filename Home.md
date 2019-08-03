@@ -1,1 +1,1 @@
-Welcome to the Genetic-Algorithms wiki!
+Welcome to the Evolution Project wiki!
