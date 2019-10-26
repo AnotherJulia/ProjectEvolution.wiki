@@ -3,7 +3,12 @@
 
 2. Download the source code from the Github page.
 
+***
+
 ![Web Server for Chrome Page](https://raw.githubusercontent.com/AnotherJulia/Genetic-Algorithms/master/WebServerSC.png)
+
+
+***
 
 3. click `Choose Folder` and select the source code you downloaded
 
